@@ -4,6 +4,14 @@ from pathlib import Path
 
 TEXT = "'Just wing it,' they said. I did - and my presentation winged it too: blank slides, forty witnesses."
 LIMIT = 140
+# The confession: advice taken, disaster delivered.
+# "Wing it" is the setup every reader recognises.
+# Blank slides are the cost, named plainly.
+# Forty witnesses make the embarrassment countable.
+# No lesson spelled out; the wreckage teaches it.
+# One line, because shame needs no paragraph.
+# The entry file gets exactly this line and a newline.
+# Shorter would lose the audience size that stings.
 
 
 def write_entry() -> str:
